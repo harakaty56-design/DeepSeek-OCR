@@ -59,6 +59,7 @@
 - [Install](#install)
 - [vLLM Inference](#vllm-inference)
 - [Transformers Inference](#transformers-inference)
+- [CV/Resume PDF Extraction](#cvresume-pdf-extraction)
   
 
 
@@ -220,6 +221,114 @@ The current open-source model supports the following modes:
 </tr>
 </table>
 
+
+## CV/Resume PDF Extraction
+
+### Overview
+
+A lightweight CV/Resume extraction tool that processes PDF documents and extracts structured information without requiring GPU resources. Perfect for quickly parsing CV PDFs into structured JSON and Markdown formats.
+
+### Features
+
+- Extract personal information (name, email, phone, address)
+- Parse education history with degrees and institutions
+- Extract professional experience with dates and responsibilities
+- Identify skills, languages, and interests
+- Support for French and English CVs
+- Export to JSON and Markdown formats
+- Batch processing support for multiple CVs
+
+### Quick Start
+
+#### Install Dependencies (Lightweight)
+
+```bash
+python3 -m pip install PyMuPDF Pillow numpy --user
+```
+
+#### Process Single CV
+
+```bash
+# Extract to both JSON and Markdown
+python3 cv_pdf_extractor.py path/to/cv.pdf
+
+# Extract to JSON only
+python3 cv_pdf_extractor.py path/to/cv.pdf json
+
+# Extract to Markdown only
+python3 cv_pdf_extractor.py path/to/cv.pdf markdown
+```
+
+#### Batch Process Multiple CVs
+
+```bash
+# Process all CVs in a directory
+python3 batch_cv_extractor.py ./cv_directory
+
+# Specify output directory and parallel workers
+python3 batch_cv_extractor.py ./cv_directory ./output 8
+```
+
+#### Create Sample CV for Testing
+
+```bash
+python3 create_sample_cv.py
+python3 cv_pdf_extractor.py sample_cv.pdf
+```
+
+### Output Examples
+
+**JSON Output:**
+```json
+{
+  "personal_info": {
+    "email": "email@example.com",
+    "phone": "+1234567890"
+  },
+  "education": [
+    {
+      "year": "2023",
+      "degree_type": "Bachelor",
+      "description": "Bachelor in Computer Science"
+    }
+  ],
+  "experience": [...],
+  "skills": {...},
+  "languages": [...]
+}
+```
+
+**Markdown Output:**
+```markdown
+# CV / Resume
+
+## Personal Information
+- **Email**: email@example.com
+- **Phone**: +1234567890
+
+## Education
+### 2023 - Bachelor
+Bachelor in Computer Science
+...
+```
+
+### Documentation
+
+For detailed documentation, see [CV_EXTRACTION_README.md](CV_EXTRACTION_README.md)
+
+### Use Cases
+
+- HR departments processing candidate CVs
+- Recruitment platforms automating CV parsing
+- Research on CV analysis and job matching
+- Educational institutions managing student CVs
+- Quick extraction of contact information from CVs
+
+### Limitations
+
+This lightweight extractor works best with text-based PDFs. For image-based/scanned CVs, use the full DeepSeek-OCR model with GPU support (see [vLLM Inference](#vllm-inference) section).
+
+---
 
 ## Acknowledgement
 

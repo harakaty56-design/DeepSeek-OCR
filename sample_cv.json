@@ -1,0 +1,67 @@
+{
+  "personal_info": {
+    "email": "harakaty56@gmail.com",
+    "phone": "+212 773-623938",
+    "marital_status": "Célibataire"
+  },
+  "profile": "Jeune diplômé en Économie et Gestion, motivé et rigoureux. Expérience en milieu industriel dans la gestion de s",
+  "education": [
+    {
+      "year": "2023",
+      "degree_type": "Licence",
+      "description": "· 2023 Licence en Économie et Gestion - Université Hassan II, Casablanca"
+    },
+    {
+      "year": "2022",
+      "degree_type": "Deug",
+      "description": "· 2022 DEUG en Économie et Gestion - Université Hassan II, Casablanca"
+    },
+    {
+      "year": "2019",
+      "degree_type": "Baccalauréat",
+      "description": "· 2019 Baccalauréat en Économie et Gestion - Lycée Technique Imam Malik, Berrechid"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2023-2024",
+      "position": "2023-2024 Gestionnaire de Stock - LEONI",
+      "company": "· Gestion des entrées et sorties de fils électriques",
+      "description": "· 2023-2024 Gestionnaire de Stock - LEONI\n  · Gestion des entrées et sorties de fils électriques\n  · Participation aux inventaires physiques\n  · Suivi des niveaux de stock et commandes"
+    },
+    {
+      "period": "2023",
+      "position": "2023 Opérateur de Production - LEONI (6 mois)",
+      "company": "· Opération de machines à câbler",
+      "description": "· 2023 Opérateur de Production - LEONI (6 mois)\n  · Opération de machines à câbler\n  · Respect des normes de qualité et de sécurité\n  · Atteinte des objectifs de production quotidiens"
+    },
+    {
+      "period": "2022-2023",
+      "position": "2022-2023 Opérateur de Production - La Maison du Cérame (6 mois)",
+      "company": "· Gestion de machines de production céramique",
+      "description": "· 2022-2023 Opérateur de Production - La Maison du Cérame (6 mois)\n  · Gestion de machines de production céramique\n  · Contrôle qualité des produits finis\n  · Maintenance préventive des équipements"
+    },
+    {
+      "period": "2022",
+      "position": "2022 Assistant Commercial - LEONI (Stage - 2 mois)",
+      "company": "· Soutien à l'équipe commerciale",
+      "description": "· 2022 Assistant Commercial - LEONI (Stage - 2 mois)\n  · Soutien à l'équipe commerciale\n  · Préparation de documents administratifs\n  · Relation clientèle"
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Techniques: Gestion de stock, Opération de machines de production"
+    ],
+    "software": [
+      "Informatique",
+      "Maîtrise de Microsoft Word",
+      "Excel"
+    ],
+    "other": [
+      "Langues: Arabe (langue maternelle), Français (courant), Anglais (intermédiaire)"
+    ]
+  },
+  "languages": [],
+  "interests": "Actualité économique, technologies industrielles, lecture",
+  "raw_text": "--- Page 1 ---\nVITAE\nInformations Personnelles:\n· Nom: HARAKAT\n· Prénom : Youness\n· Adresse : Casablanca, Maroc\n· Téléphone : +212 773-623938\n· Email: harakaty56@gmail.com\n· Statut matrimonial : Célibataire\nProfil Professionnel:\nJeune diplômé en Économie et Gestion, motivé et rigoureux. Expérience en milieu industriel dans la gestion de s\nFormation:\n· 2023 Licence en Économie et Gestion - Université Hassan II, Casablanca\n· 2022 DEUG en Économie et Gestion - Université Hassan II, Casablanca\n· 2019 Baccalauréat en Économie et Gestion - Lycée Technique Imam Malik, Berrechid\nExpérience Professionnelle:\n· 2023-2024 Gestionnaire de Stock - LEONI\n  · Gestion des entrées et sorties de fils électriques\n  · Participation aux inventaires physiques\n  · Suivi des niveaux de stock et commandes\n· 2023 Opérateur de Production - LEONI (6 mois)\n  · Opération de machines à câbler\n  · Respect des normes de qualité et de sécurité\n  · Atteinte des objectifs de production quotidiens\n· 2022-2023 Opérateur de Production - La Maison du Cérame (6 mois)\n  · Gestion de machines de production céramique\n  · Contrôle qualité des produits finis\n  · Maintenance préventive des équipements\n· 2022 Assistant Commercial - LEONI (Stage - 2 mois)\n  · Soutien à l'équipe commerciale\n  · Préparation de documents administratifs\n  · Relation clientèle\nCompétences:\n· Informatique: Maîtrise de Microsoft Word, Excel\n· Langues: Arabe (langue maternelle), Français (courant), Anglais (intermédiaire)\n· Techniques: Gestion de stock, Opération de machines de production\nCentres d'Intérêt:\nActualité économique, technologies industrielles, lecture"
+}
