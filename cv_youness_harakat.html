@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Youness HARAKAT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .header .title {
+            font-size: 20px;
+            font-weight: 300;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            font-size: 14px;
+        }
+
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .content {
+            padding: 40px 50px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .profile-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #764ba2;
+        }
+
+        .experience-item:last-child, .education-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+
+        .item-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .item-date {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: 500;
+        }
+
+        .item-company {
+            font-size: 16px;
+            color: #764ba2;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .item-description {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .item-description li {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 6px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .item-description li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #764ba2;
+            font-weight: bold;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .skill-category h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        .skill-category p {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .interests {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .personal-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .personal-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .personal-info-item {
+            font-size: 15px;
+            color: #555;
+        }
+
+        .personal-info-item strong {
+            color: #333;
+            font-weight: 600;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .content {
+                padding: 30px 25px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>YOUNESS HARAKAT</h1>
+            <div class="title">Gestionnaire de Stock | Économie et Gestion</div>
+            <div class="contact-info">
+                <div>📍 Casablanca, Maroc</div>
+                <div>📞 +212 773-623938</div>
+                <div>✉️ harakaty56@gmail.com</div>
+                <div>👤 Célibataire</div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Profil Professionnel</h2>
+                <p class="profile-text">
+                    Jeune diplômé en Économie et Gestion, motivé et rigoureux, avec une expérience solide en milieu industriel. 
+                    Compétences avérées en gestion de stock et opération de machines de production. Capacité démontrée à respecter 
+                    les normes de qualité et de sécurité tout en atteignant les objectifs de production. À la recherche d'un poste 
+                    challengeant pour mettre à profit mes compétences analytiques et opérationnelles dans un environnement dynamique.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Expérience Professionnelle</h2>
+                
+                <div class="experience-item">
+                    <div class="item-header">
+                        <div class="item-title">Gestionnaire de Stock</div>
+                        <div class="item-date">2023 - 2024</div>
+                    </div>
+                    <div class="item-company">LEONI</div>
+                    <ul class="item-description">
+                        <li>Gestion efficace des entrées et sorties de fils électriques</li>
+                        <li>Participation active aux inventaires physiques et réconciliation des écarts</li>
+                        <li>Suivi rigoureux des niveaux de stock et gestion des commandes</li>
+                        <li>Optimisation des processus de stockage et réduction des pertes</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-header">
+                        <div class="item-title">Opérateur de Production</div>
+                        <div class="item-date">2023 (6 mois)</div>
+                    </div>
+                    <div class="item-company">LEONI</div>
+                    <ul class="item-description">
+                        <li>Opération professionnelle de machines à câbler</li>
+                        <li>Respect strict des normes de qualité et de sécurité</li>
+                        <li>Atteinte constante des objectifs de production quotidiens</li>
+                        <li>Maintenance de premier niveau des équipements</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-header">
+                        <div class="item-title">Opérateur de Production</div>
+                        <div class="item-date">2022 - 2023 (6 mois)</div>
+                    </div>
+                    <div class="item-company">La Maison du Cérame</div>
+                    <ul class="item-description">
+                        <li>Gestion autonome de machines de production céramique</li>
+                        <li>Contrôle qualité rigoureux des produits finis</li>
+                        <li>Maintenance préventive des équipements de production</li>
+                        <li>Contribution à l'amélioration continue des processus</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="item-header">
+                        <div class="item-title">Assistant Commercial</div>
+                        <div class="item-date">2022 (Stage - 2 mois)</div>
+                    </div>
+                    <div class="item-company">LEONI</div>
+                    <ul class="item-description">
+                        <li>Soutien efficace à l'équipe commerciale</li>
+                        <li>Préparation et gestion de documents administratifs</li>
+                        <li>Gestion de la relation clientèle et suivi des demandes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Formation</h2>
+                
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">Licence en Économie et Gestion</div>
+                        <div class="item-date">2023</div>
+                    </div>
+                    <div class="item-company">Université Hassan II, Casablanca</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">DEUG en Économie et Gestion</div>
+                        <div class="item-date">2022</div>
+                    </div>
+                    <div class="item-company">Université Hassan II, Casablanca</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">Baccalauréat en Économie et Gestion</div>
+                        <div class="item-date">2019</div>
+                    </div>
+                    <div class="item-company">Lycée Technique Imam Malik, Berrechid</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Compétences</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>💻 Informatique</h3>
+                        <p>Maîtrise de Microsoft Word, Excel (tableaux croisés dynamiques, formules avancées)</p>
+                    </div>
+                    <div class="skill-category">
+                        <h3>🌍 Langues</h3>
+                        <p>Arabe (langue maternelle)<br>Français (courant)<br>Anglais (intermédiaire)</p>
+                    </div>
+                    <div class="skill-category">
+                        <h3>⚙️ Compétences Techniques</h3>
+                        <p>Gestion de stock et inventaire<br>Opération de machines de production<br>Contrôle qualité</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Centres d'Intérêt</h2>
+                <p class="interests">
+                    Actualité économique • Technologies industrielles • Lecture • Veille technologique
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
